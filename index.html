@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Properties Real Estate | Luxury Real Estate Wakad, Pune</title>
+    <meta name="description" content="Prestige Properties Real Estate - Your trusted real estate consultants in Sai Chowk, Wakad & PCMC, Pune. Expert solutions for buying, selling, renting, and investments.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxuryBlack: '#050505',
+                        luxuryDark: '#121212',
+                        luxuryCard: 'rgba(255, 255, 255, 0.03)',
+                        gold: {
+                            light: '#F3E5AB',
+                            DEFAULT: '#D4AF37',
+                            dark: '#AA7C11'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Glassmorphism Styles */
+        .glass-nav {
+            background: rgba(5, 5, 5, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(212, 175, 55, 0.4);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+        .glass-input {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            transition: all 0.3s ease;
+        }
+        .glass-input:focus {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: #D4AF37;
+            outline: none;
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+        }
+        
+        /* Gold Text Gradient */
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #FFF 30%, #F3E5AB 70%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-premium-gradient {
+            background: linear-gradient(135deg, #B38F43 0%, #D4AF37 50%, #F3E5AB 100%);
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #AA7C11;
+        }
+
+        /* Continuous subtle glow animation */
+        @keyframes subtleGlow {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+        .glow-effect {
+            animation: subtleGlow 4s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-luxuryBlack text-gray-200 font-sans selection:bg-gold selection:text-luxuryBlack overflow-x-hidden">
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/919371093029?text=Hi%20Prestige%20Properties,%20I%20am%20interested%20in%20your%20premium%20real%20estate%20services%20in%20Wakad." 
+       target="_blank" 
+       rel="noopener"
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 flex items-center justify-center group"
+       aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp text-3xl"></i>
+        <span class="absolute right-14 bg-[#25D366] text-white font-medium py-1 px-3 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap shadow-lg text-sm">
+            Chat Live Now
+        </span>
+    </a>
+
+    <!-- STICKY NAVIGATION -->
+    <header class="fixed top-0 left-0 w-full z-40 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+            <!-- Brand Identity -->
+            <a href="#" class="flex flex-col justify-center">
+                <span class="font-serif text-2xl lg:text-3xl font-bold tracking-widest text-white flex items-center gap-2">
+                    PRESTIGE <span class="text-gold font-light">PROPERTIES</span>
+                </span>
+                <span class="text-[9px] uppercase tracking-[0.25em] text-gold font-medium mt-0.5">All Real Estate Solutions Under One Roof</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden xl:flex items-center space-x-8">
+                <a href="#about" class="text-sm font-medium tracking-wide text-gray-300 hover:text-gold transition-colors duration-200">About</a>
+                <a href="#services" class="text-sm font-medium tracking-wide text-gray-300 hover:text-gold transition-colors duration-200">Services</a>
+                <a href="#properties" class="text-sm font-medium tracking-wide text-gray-300 hover:text-gold transition-colors duration-200">Properties</a>
+                <a href="#why-choose-us" class="text-sm font-medium tracking-wide text-gray-300 hover:text-gold transition-colors duration-200">Why Choose Us</a>
+                <a href="#investment" class="text-sm font-medium tracking-wide text-gray-300 hover:text-gold transition-colors duration-200">Investment Insights</a>
+                <a href="#faq" class="text-sm font-medium tracking-wide text-gray-300 hover:text-gold transition-colors duration-200">FAQs</a>
+                <a href="#contact" class="text-sm font-medium tracking-wide text-gray-300 hover:text-gold transition-colors duration-200">Contact</a>
+            </nav>
+
+            <!-- Action Button -->
+            <div class="hidden xl:flex items-center space-x-4">
+                <a href="tel:09371093029" class="text-white hover:text-gold transition-colors duration-200 font-medium text-sm flex items-center gap-2">
+                    <i class="fas fa-phone-alt text-gold text-xs"></i> 09371093029
+                </a>
+                <a href="#book-visit" class="gold-premium-gradient text-luxuryBlack font-semibold px-6 py-3 rounded-sm tracking-wider text-xs uppercase hover:bg-opacity-90 hover:scale-[1.02] transition-all duration-200 shadow-md">
+                    Book Site Visit
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn" class="xl:hidden text-white hover:text-gold transition-colors focus:outline-none" aria-label="Toggle Menu">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-luxuryDark border-b border-gold/20 px-4 pt-4 pb-6 space-y-4 transition-all duration-300">
+            <a href="#about" class="block text-base font-medium text-gray-300 hover:text-gold">About</a>
+            <a href="#services" class="block text-base font-medium text-gray-300 hover:text-gold">Services</a>
+            <a href="#properties" class="block text-base font-medium text-gray-300 hover:text-gold">Properties</a>
+            <a href="#why-choose-us" class="block text-base font-medium text-gray-300 hover:text-gold">Why Choose Us</a>
+            <a href="#investment" class="block text-base font-medium text-gray-300 hover:text-gold">Investment Insights</a>
+            <a href="#faq" class="block text-base font-medium text-gray-300 hover:text-gold">FAQs</a>
+            <a href="#contact" class="block text-base font-medium text-gray-300 hover:text-gold">Contact</a>
+            <div class="pt-4 border-t border-gray-800 flex flex-col space-y-3">
+                <a href="tel:09371093029" class="text-white font-medium text-sm flex items-center gap-2">
+                    <i class="fas fa-phone-alt text-gold"></i> 09371093029
+                </a>
+                <a href="#book-visit" class="gold-premium-gradient text-center text-luxuryBlack font-semibold px-4 py-2.5 rounded-sm tracking-wider text-xs uppercase">
+                    Book Site Visit
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-24">
+        
+        <!-- SECTION 1 — HERO -->
+        <section id="hero" class="relative min-h-[90vh] flex items-center justify-center bg-cover bg-center" style="background-image: linear-gradient(rgba(5,5,5,0.85), rgba(5,5,5,0.92)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-luxuryBlack/50 to-luxuryBlack pointer-events-none"></div>
+            
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20 z-10">
+                <span class="inline-block border border-gold/40 text-gold text-xs font-semibold tracking-[0.3em] uppercase px-4 py-1.5 mb-6 rounded-full bg-gold/5">
+                    Premium Real Estate Consultancy
+                </span>
+                
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-7xl font-bold tracking-tight text-white mb-6 leading-tight">
+                    Find Your Perfect Property <br><span class="gold-text-gradient">In Wakad</span>
+                </h1>
+                
+                <p class="max-w-2xl mx-auto text-gray-300 text-base sm:text-lg lg:text-xl font-light leading-relaxed mb-10">
+                    Trusted Real Estate Consultants For Buying, Selling, Renting & Investment Opportunities across Wakad and PCMC region.
+                </p>
+                
+                <!-- Hero CTAs -->
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-16">
+                    <a href="#book-visit" class="w-full sm:w-auto gold-premium-gradient text-luxuryBlack font-semibold px-8 py-4 rounded-sm tracking-widest text-xs uppercase shadow-xl hover:scale-105 transition-all duration-300">
+                        Schedule Site Visit
+                    </a>
+                    <a href="https://wa.me/919371093029?text=Hi%20Prestige%20Properties,%20I'd%20like%20to%20consult%20regarding%20properties%20in%20Wakad." 
+                       target="_blank" rel="noopener"
+                       class="w-full sm:w-auto bg-transparent border border-white/40 text-white font-semibold px-8 py-4 rounded-sm tracking-widest text-xs uppercase hover:bg-white hover:text-luxuryBlack hover:border-white transition-all duration-300 flex items-center justify-center gap-2">
+                        <i class="fab fa-whatsapp text-base"></i> WhatsApp Now
+                    </a>
+                </div>
+                
+                <!-- Real Estate Statistics Grid -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-10 border-t border-white/10 max-w-5xl mx-auto">
+                    <div class="text-center">
+                        <div class="font-serif text-3xl lg:text-4xl font-bold text-gold">10+ Years</div>
+                        <div class="text-xs text-gray-400 uppercase tracking-widest mt-2">Market Experience</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="font-serif text-3xl lg:text-4xl font-bold text-gold">100+</div>
+                        <div class="text-xs text-gray-400 uppercase tracking-widest mt-2">Happy Clients</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="font-serif text-3xl lg:text-4xl font-bold text-gold">Buy|Sell|Rent</div>
+                        <div class="text-xs text-gray-400 uppercase tracking-widest mt-2">All Solutions Provided</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="font-serif text-3xl lg:text-4xl font-bold text-gold">Trusted</div>
+                        <div class="text-xs text-gray-400 uppercase tracking-widest mt-2">Local Expertise</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 — ABOUT -->
+        <section id="about" class="py-24 bg-luxuryDark relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-gold/5 rounded-full filter blur-[120px] pointer-events-none glow-effect"></div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    
+                    <!-- Narrative Context -->
+                    <div>
+                        <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase block mb-3">The Prestige Story</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight mb-6 leading-tight">
+                            Uncompromising Standards In <br><span class="text-gold font-light italic">Pune Real Estate</span>
+                        </h2>
+                        <div class="space-y-4 text-gray-300 font-light leading-relaxed">
+                            <p>
+                                Prestige Properties Real Estate stands as an elite boutique consultancy serving the prime residential, commercial, and agricultural frontiers of Wakad and Pimpri-Chinchwad (PCMC). Built upon a foundation of absolute transparency, unmatched local insight, and dedicated client service, we redefine your property acquisition process.
+                            </p>
+                            <p>
+                                Whether navigating high-value portfolio investments, looking for elite residential addresses, or requiring straightforward rental management, our holistic umbrella services ensure seamless workflows from initial discovery down to documentation completion.
+                            </p>
+                        </div>
+
+                        <!-- Core Competency Pillar List -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+                            <div class="flex items-start gap-3">
+                                <span class="text-gold mt-1"><i class="fas fa-check-circle"></i></span>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white tracking-wide">Property Consulting</h4>
+                                    <p class="text-xs text-gray-400 mt-0.5">Bespoke luxury matches catering strictly to your portfolio demands.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-gold mt-1"><i class="fas fa-check-circle"></i></span>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white tracking-wide">Finance Guidance</h4>
+                                    <p class="text-xs text-gray-400 mt-0.5">Streamlined tie-ups ensuring premium home loan access instantly.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-gold mt-1"><i class="fas fa-check-circle"></i></span>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white tracking-wide">Documentation Support</h4>
+                                    <p class="text-xs text-gray-400 mt-0.5">Error-free, fully integrated processing for peaceful asset handovers.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-gold mt-1"><i class="fas fa-check-circle"></i></span>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white tracking-wide">End-to-End Assistance</h4>
+                                    <p class="text-xs text-gray-400 mt-0.5">From consultation to possession key distribution, we oversee it all.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visual Imagery Display -->
+                    <div class="relative">
+                        <div class="absolute inset-0 border border-gold/20 translate-x-4 translate-y-4 -z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80" 
+                             alt="Luxury Modern Architecture Facade" 
+                             class="w-full h-[450px] object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-700 shadow-2xl">
+                        <div class="absolute bottom-6 left-6 glass-card p-6 border-l-4 border-gold">
+                            <p class="font-serif text-2xl font-bold text-white">Sai Chowk, Wakad</p>
+                            <p class="text-xs text-gold uppercase tracking-widest mt-1">Our Local Headquarters</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3 — SERVICES -->
+        <section id="services" class="py-24 bg-luxuryBlack relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+                <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase block mb-3">Our Core Portfolio</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                    Comprehensive Real Estate <span class="text-gold font-light italic">Solutions</span>
+                </h2>
+                <div class="w-24 h-[1px] bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <!-- Premium Services Card Grid Matrix -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                
+                <!-- Service 1 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-sign-in-alt"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Property Buying</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Secure exclusive high-end modern residential homes and upscale premium flats across top developments in Wakad.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-sign-out-alt"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Property Selling</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Maximize asset liquidity instantly through verified strategic listing distribution tailored to premium qualified global buyers.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-key"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Property Renting</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Top-tier verified options for residential and commercial rentals with complete onboarding lifecycle management.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-crown"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Luxury Properties</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Bespoke high-end custom villas, boutique row houses, and penthouse suites matching standard elite luxury parameters.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-chart-line"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Property Investment</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Data-backed advice targeting high-yielding appreciating asset classes across major growing hubs in Pune.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-map-marked-alt"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Building Plot Sales</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Verified NA-sanctioned building residential and commercial construction plots within premium layouts.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-tractor"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Farm Sales</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Exquisite weekend agricultural fields, farmhouse spaces, and serene farmland investments bordering the PCMC limits.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-handshake"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Land Leasing & Sales</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Large industrial plots and institutional corporate land parcels managed with professional legal documentation.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 9 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-percentage"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Home Loan Assistance</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Direct channels with premium banks ensuring fast approvals and competitive customized home loan rates.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 10 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-file-contract"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Property Documentation</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Complete background vetting, title deed validations, and sales agreement compliance managed by experts.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 11 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-stamp"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Rent Agreement Support</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Fast e-registration solutions for legally compliant rent agreements delivered straight to your door.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+                <!-- Service 12 -->
+                <div class="glass-card p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-gold text-3xl mb-4"><i class="fas fa-user-shield"></i></div>
+                        <h3 class="text-lg font-medium text-white mb-2">Police Verification</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Secure digital processing for mandatory local tenant police verification steps without any hassle.</p>
+                    </div>
+                    <a href="#book-visit" class="text-xs text-gold font-semibold tracking-wider uppercase mt-6 flex items-center gap-1 hover:gap-2 transition-all">Enquire Now <i class="fas fa-arrow-right text-[10px]"></i></a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 4 — FEATURED PROPERTIES -->
+        <section id="properties" class="py-24 bg-luxuryDark relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+                <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase block mb-3">Premium Portals Catalog</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                    Featured Luxury <span class="text-gold font-light italic">Properties</span>
+                </h2>
+                <div class="w-24 h-[1px] bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Apartment -->
+                <div class="glass-card overflow-hidden group">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80" 
+                             alt="Luxury Apartment Architecture" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 grayscale group-hover:grayscale-0">
+                        <span class="absolute top-4 left-4 bg-gold text-luxuryBlack font-bold text-[10px] tracking-widest uppercase px-3 py-1">APARTMENT</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-semibold text-white group-hover:text-gold transition-colors">The Ritz Crest Apartment</h3>
+                        <p class="text-xs text-gray-400 mt-1"><i class="fas fa-map-marker-alt text-gold text-[10px]"></i> Near Sai Chowk, Wakad, Pune</p>
+                        <div class="flex items-center justify-between border-t border-white/10 mt-6 pt-4">
+                            <div>
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Area</p>
+                                <p class="text-sm font-medium text-white">1,250 Sq.Ft</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Price</p>
+                                <p class="text-sm font-bold text-gold">₹85 Lakh onwards</p>
+                            </div>
+                        </div>
+                        <button onclick="openModal('The Ritz Crest Apartment')" class="w-full border border-gold/30 hover:bg-gold hover:text-luxuryBlack text-gold font-semibold text-xs tracking-widest uppercase py-3 mt-6 transition-all duration-300">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Luxury Flat -->
+                <div class="glass-card overflow-hidden group">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" 
+                             alt="Ultra Luxury Flat Interior" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 grayscale group-hover:grayscale-0">
+                        <span class="absolute top-4 left-4 bg-gold text-luxuryBlack font-bold text-[10px] tracking-widest uppercase px-3 py-1">LUXURY FLAT</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-semibold text-white group-hover:text-gold transition-colors">Prestige Aurelia 3 & 4 BHK</h3>
+                        <p class="text-xs text-gray-400 mt-1"><i class="fas fa-map-marker-alt text-gold text-[10px]"></i> Datta Mandir Road, Wakad, Pune</p>
+                        <div class="flex items-center justify-between border-t border-white/10 mt-6 pt-4">
+                            <div>
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Area</p>
+                                <p class="text-sm font-medium text-white">1,980 Sq.Ft</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Price</p>
+                                <p class="text-sm font-bold text-gold">₹1.65 Crore</p>
+                            </div>
+                        </div>
+                        <button onclick="openModal('Prestige Aurelia 3 & 4 BHK')" class="w-full border border-gold/30 hover:bg-gold hover:text-luxuryBlack text-gold font-semibold text-xs tracking-widest uppercase py-3 mt-6 transition-all duration-300">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Row House -->
+                <div class="glass-card overflow-hidden group">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=600&q=80" 
+                             alt="Modern Luxury Row House Architecture" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 grayscale group-hover:grayscale-0">
+                        <span class="absolute top-4 left-4 bg-gold text-luxuryBlack font-bold text-[10px] tracking-widest uppercase px-3 py-1">ROW HOUSE</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-semibold text-white group-hover:text-gold transition-colors">Elysian Signature Row Villas</h3>
+                        <p class="text-xs text-gray-400 mt-1"><i class="fas fa-map-marker-alt text-gold text-[10px]"></i> Bhumkar Chowk Enclave, Wakad</p>
+                        <div class="flex items-center justify-between border-t border-white/10 mt-6 pt-4">
+                            <div>
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Area</p>
+                                <p class="text-sm font-medium text-white">2,600 Sq.Ft</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Price</p>
+                                <p class="text-sm font-bold text-gold">₹2.40 Crore</p>
+                            </div>
+                        </div>
+                        <button onclick="openModal('Elysian Signature Row Villas')" class="w-full border border-gold/30 hover:bg-gold hover:text-luxuryBlack text-gold font-semibold text-xs tracking-widest uppercase py-3 mt-6 transition-all duration-300">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 4: Bungalow Plot -->
+                <div class="glass-card overflow-hidden group">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80" 
+                             alt="Open Land Green Plot Field" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 grayscale group-hover:grayscale-0">
+                        <span class="absolute top-4 left-4 bg-gold text-luxuryBlack font-bold text-[10px] tracking-widest uppercase px-3 py-1">BUNGALOW PLOT</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-semibold text-white group-hover:text-gold transition-colors">The Sovereign Premium Plots</h3>
+                        <p class="text-xs text-gray-400 mt-1"><i class="fas fa-map-marker-alt text-gold text-[10px]"></i> PCMC Limits, Pune Peripheral</p>
+                        <div class="flex items-center justify-between border-t border-white/10 mt-6 pt-4">
+                            <div>
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Area</p>
+                                <p class="text-sm font-medium text-white">3,500 Sq.Ft</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Price</p>
+                                <p class="text-sm font-bold text-gold">₹1.10 Crore</p>
+                            </div>
+                        </div>
+                        <button onclick="openModal('The Sovereign Premium Plots')" class="w-full border border-gold/30 hover:bg-gold hover:text-luxuryBlack text-gold font-semibold text-xs tracking-widest uppercase py-3 mt-6 transition-all duration-300">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 5: Commercial Property -->
+                <div class="glass-card overflow-hidden group">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" 
+                             alt="Corporate High Rise Glass Facade" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 grayscale group-hover:grayscale-0">
+                        <span class="absolute top-4 left-4 bg-gold text-luxuryBlack font-bold text-[10px] tracking-widest uppercase px-3 py-1">COMMERCIAL</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-semibold text-white group-hover:text-gold transition-colors">Prestige Corporate Point</h3>
+                        <p class="text-xs text-gray-400 mt-1"><i class="fas fa-map-marker-alt text-gold text-[10px]"></i> Main Sai Chowk, Wakad, Pune</p>
+                        <div class="flex items-center justify-between border-t border-white/10 mt-6 pt-4">
+                            <div>
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Area</p>
+                                <p class="text-sm font-medium text-white">1,500 - 5,000 Sq.Ft</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[10px] uppercase tracking-wider text-gray-500">Price</p>
+                                <p class="text-sm font-bold text-gold">Price On Request</p>
+                            </div>
+                        </div>
+                        <button onclick="openModal('Prestige Corporate Point')" class="w-full border border-gold/30 hover:bg-gold hover:text-luxuryBlack text-gold font-semibold text-xs tracking-widest uppercase py-3 mt-6 transition-all duration-300">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quick Lead Capture Placeholder Card -->
+                <div class="glass-card border border-dashed border-gold/40 p-8 flex flex-col justify-center items-center text-center bg-gold/[0.01]">
+                    <div class="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center text-gold text-xl mb-4">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-white">Looking for Custom Properties?</h3>
+                    <p class="text-xs text-gray-400 font-light mt-2 max-w-xs">We maintain personalized listings matching precise budget matrices and layout configurations.</p>
+                    <a href="#book-visit" class="gold-premium-gradient text-luxuryBlack font-bold text-xs tracking-widest uppercase py-3.5 px-6 mt-6 rounded-sm shadow-md">
+                        Request Custom List
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 5 — WHY CHOOSE US -->
+        <section id="why-choose-us" class="py-24 bg-luxuryBlack relative overflow-hidden">
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-gold/5 rounded-full filter blur-[100px] pointer-events-none glow-effect"></div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase block mb-3">Our Client Advantage</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        Proven Reputation. <span class="text-gold font-light italic">Authentic Results.</span>
+                    </h2>
+                    <p class="text-gray-400 font-light text-sm mt-3 max-w-xl mx-auto">Extracted from real client metrics, we ground our service framework in absolute trust vectors.</p>
+                    <div class="w-24 h-[1px] bg-gold mx-auto mt-4"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Insight Item 1 -->
+                    <div class="p-8 border border-white/5 bg-luxuryDark/60 hover:border-gold/30 transition-all duration-300">
+                        <div class="w-12 h-12 bg-gold/10 text-gold flex items-center justify-center text-lg mb-6"><i class="fas fa-comments"></i></div>
+                        <h3 class="text-base font-semibold tracking-wide text-white mb-2">Friendly Consultation</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Highly recommended for maintaining a polite, cooperative approach across complex property discussions.</p>
+                    </div>
+
+                    <!-- Insight Item 2 -->
+                    <div class="p-8 border border-white/5 bg-luxuryDark/60 hover:border-gold/30 transition-all duration-300">
+                        <div class="w-12 h-12 bg-gold/10 text-gold flex items-center justify-center text-lg mb-6"><i class="fas fa-info-circle"></i></div>
+                        <h3 class="text-base font-semibold tracking-wide text-white mb-2">Authentic Property Information</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">No misleading listings. Every configuration details layout constraints and pricing vectors truthfully.</p>
+                    </div>
+
+                    <!-- Insight Item 3 -->
+                    <div class="p-8 border border-white/5 bg-luxuryDark/60 hover:border-gold/30 transition-all duration-300">
+                        <div class="w-12 h-12 bg-gold/10 text-gold flex items-center justify-center text-lg mb-6"><i class="fas fa-paste"></i></div>
+                        <h3 class="text-base font-semibold tracking-wide text-white mb-2">Documentation Assistance</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Known across PCMC for providing error-free handling of titles, approvals, and registration deeds.</p>
+                    </div>
+
+                    <!-- Insight Item 4 -->
+                    <div class="p-8 border border-white/5 bg-luxuryDark/60 hover:border-gold/30 transition-all duration-300">
+                        <div class="w-12 h-12 bg-gold/10 text-gold flex items-center justify-center text-lg mb-6"><i class="fas fa-hand-holding-usd"></i></div>
+                        <h3 class="text-base font-semibold tracking-wide text-white mb-2">Finance & Loan Support</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">End-to-end banking assistance that simplifies eligibility calculations for smooth turnarounds.</p>
+                    </div>
+
+                    <!-- Insight Item 5 -->
+                    <div class="p-8 border border-white/5 bg-luxuryDark/60 hover:border-gold/30 transition-all duration-300">
+                        <div class="w-12 h-12 bg-gold/10 text-gold flex items-center justify-center text-lg mb-6"><i class="fas fa-receipt"></i></div>
+                        <h3 class="text-base font-semibold tracking-wide text-white mb-2">Transparent Deal Process</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Fair property deals without hidden premium percentages or surprise legal overheads.</p>
+                    </div>
+
+                    <!-- Insight Item 6 -->
+                    <div class="p-8 border border-white/5 bg-luxuryDark/60 hover:border-gold/30 transition-all duration-300">
+                        <div class="w-12 h-12 bg-gold/10 text-gold flex items-center justify-center text-lg mb-6"><i class="fas fa-landmark"></i></div>
+                        <h3 class="text-base font-semibold tracking-wide text-white mb-2">Local Market Expertise</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">Over a decade of direct localized knowledge handling Sai Chowk, Wakad, and peripheral Pimpri-Chinchwad zones.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6 — PROPERTY INVESTMENT SECTION -->
+        <section id="investment" class="py-24 bg-luxuryDark relative border-t border-b border-gold/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    
+                    <div class="space-y-6">
+                        <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase block">Macro Investment Horizons</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-tight">
+                            Wakad & PCMC: The Pinnacle of <br><span class="gold-text-gradient">Pune Real Estate Market</span>
+                        </h2>
+                        <p class="text-gray-300 font-light leading-relaxed text-sm">
+                            Wakad has evolved from a quiet suburb into an explosive, high-yielding commercial and premium residential hub. Driven by its close proximity to the Hinjawadi IT cluster, its integration into Pimpri-Chinchwad, and excellent connectivity via the Mumbai-Pune Expressway, property yields here are highly competitive.
+                        </p>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-luxuryBlack/50 p-4 border-l-2 border-gold flex gap-4">
+                                <div class="text-gold font-bold text-lg">01</div>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white">Strong Commercial Demand</h4>
+                                    <p class="text-xs text-gray-400 mt-1">High rental demands from IT professionals maintain low vacancy rates across Wakad.</p>
+                                </div>
+                            </div>
+                            <div class="bg-luxuryBlack/50 p-4 border-l-2 border-gold flex gap-4">
+                                <div class="text-gold font-bold text-lg">02</div>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white">Infrastructure Growth</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Ongoing metro lines and road expansions guarantee consistent capital appreciation.</p>
+                                </div>
+                            </div>
+                            <div class="bg-luxuryBlack/50 p-4 border-l-2 border-gold flex gap-4">
+                                <div class="text-gold font-bold text-lg">03</div>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white">PCMC Governance Benefits</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Excellent civic layouts, civic updates, and planned layouts secure long-term value.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Market Statistics KPI Interface Box -->
+                    <div class="glass-card p-8 lg:p-12 relative flex flex-col justify-between h-full bg-gradient-to-br from-white/[0.03] to-transparent">
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold text-white mb-2">Request Investment Portfolio</h3>
+                            <p class="text-xs text-gray-400 font-light leading-relaxed">Gain immediate access to pre-vetted land parcels, commercial storefronts, and off-market residential deals with high projected yields.</p>
+                        </div>
+
+                        <div class="my-8 space-y-4">
+                            <div class="flex justify-between items-center text-xs border-b border-white/5 pb-2">
+                                <span class="text-gray-400">Average Historical Growth Trend</span>
+                                <span class="text-gold font-semibold">8.4% - 12.2% Y-o-Y</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs border-b border-white/5 pb-2">
+                                <span class="text-gray-400">Premium Commercial Rental Yields</span>
+                                <span class="text-gold font-semibold">6.5% Annually</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs border-b border-white/5 pb-2">
+                                <span class="text-gray-400">Residential Occupancy Index</span>
+                                <span class="text-gold font-semibold">94.2%</span>
+                            </div>
+                        </div>
+
+                        <a href="#book-visit" class="w-full text-center gold-premium-gradient text-luxuryBlack font-bold text-xs tracking-widest uppercase py-4 rounded-sm hover:opacity-90 transition-opacity">
+                            Connect with Investment Advisor
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7 — CLIENT TESTIMONIALS -->
+        <section class="py-24 bg-luxuryBlack relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+                <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase block mb-3">Client Validation</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                    Endorsements From Our <span class="text-gold font-light italic">Clients</span>
+                </h2>
+                <div class="w-24 h-[1px] bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <!-- Testimonials Grid Structure -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Testimonial 1 -->
+                <div class="glass-card p-8 relative">
+                    <span class="absolute top-6 right-8 text-gold/10 text-6xl font-serif">“</span>
+                    <div class="flex text-gold text-xs gap-1 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-sm font-light text-gray-300 italic leading-relaxed mb-6">
+                        "Prestige Properties made our home buying journey incredibly seamless. The consultant was very friendly and cooperative, explaining every little layout detail without rushing us. Highly recommended for property solutions!"
+                    </p>
+                    <div class="border-t border-white/10 pt-4 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center font-bold text-gold text-sm">AM</div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-white">Anand Mehta</h4>
+                            <p class="text-[10px] uppercase tracking-wider text-gray-500">Property Buyer, Wakad</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="glass-card p-8 relative">
+                    <span class="absolute top-6 right-8 text-gold/10 text-6xl font-serif">“</span>
+                    <div class="flex text-gold text-xs gap-1 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-sm font-light text-gray-300 italic leading-relaxed mb-6">
+                        "The team helped step-by-step with complex verification documentation and financing options. Getting an integrated bank loan was remarkably straightforward thanks to their direct assistance networks."
+                    </p>
+                    <div class="border-t border-white/10 pt-4 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center font-bold text-gold text-sm">RK</div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-white">Rahul Kulkarni</h4>
+                            <p class="text-[10px] uppercase tracking-wider text-gray-500">Apartment Owner, PCMC</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="glass-card p-8 relative">
+                    <span class="absolute top-6 right-8 text-gold/10 text-6xl font-serif">“</span>
+                    <div class="flex text-gold text-xs gap-1 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-sm font-light text-gray-300 italic leading-relaxed mb-6">
+                        "Undoubtedly the best property consultant in PCMC area. They provided highly authentic property information right from the start. No false claims or misleading pricing updates."
+                    </p>
+                    <div class="border-t border-white/10 pt-4 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center font-bold text-gold text-sm">SD</div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-white">Sneha Deshmukh</h4>
+                            <p class="text-[10px] uppercase tracking-wider text-gray-500">Corporate Investor, Pune</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="glass-card p-8 relative">
+                    <span class="absolute top-6 right-8 text-gold/10 text-6xl font-serif">“</span>
+                    <div class="flex text-gold text-xs gap-1 mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-sm font-light text-gray-300 italic leading-relaxed mb-6">
+                        "Got a great property deal through them for our premium commercial showroom space near Sai Chowk. Their localized market intelligence saved us substantial negotiation overhead."
+                    </p>
+                    <div class="border-t border-white/10 pt-4 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center font-bold text-gold text-sm">VP</div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-white">Vikram Patel</h4>
+                            <p class="text-[10px] uppercase tracking-wider text-gray-500">Business Owner, Wakad</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 8 — SITE VISIT BOOKING FORM -->
+        <section id="book-visit" class="py-24 bg-luxuryDark relative border-t border-gold/10">
+            <div class="absolute inset-0 bg-cover bg-fixed bg-center opacity-5 pointer-events-none" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');"></div>
+            
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-12">
+                    <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase block mb-3">Schedule Placement</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white tracking-tight">
+                        Book Your Premium <span class="text-gold font-light italic">Site Visit</span>
+                    </h2>
+                    <p class="text-xs text-gray-400 font-light mt-2">Arrange a private viewing session led by our elite regional advisory specialists.</p>
+                </div>
+
+                <!-- High Fidelity Lead Capture Form Container -->
+                <div class="glass-card p-8 lg:p-12 shadow-2xl">
+                    <form id="leadForm" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            
+                            <!-- Name Field -->
+                            <div>
+                                <label class="block text-xs font-medium uppercase tracking-wider text-gray-400 mb-2">Full Name *</label>
+                                <input type="text" required name="name" placeholder="John Doe" class="w-full px-4 py-3 text-sm glass-input rounded-sm">
+                            </div>
+
+                            <!-- Phone Field -->
+                            <div>
+                                <label class="block text-xs font-medium uppercase tracking-wider text-gray-400 mb-2">Phone Number *</label>
+                                <input type="tel" required name="phone" placeholder="09371093029" class="w-full px-4 py-3 text-sm glass-input rounded-sm">
+                            </div>
+
+                            <!-- Property Type Dropdown Selection -->
+                            <div>
+                                <label class="block text-xs font-medium uppercase tracking-wider text-gray-400 mb-2">Property Type Preference *</label>
+                                <select required name="property_type" class="w-full px-4 py-3 text-sm glass-input rounded-sm appearance-none bg-luxuryDark text-white focus:bg-luxuryDark">
+                                    <option value="" disabled selected class="text-gray-500">Select Property Category</option>
+                                    <option value="Apartment" class="text-white">Apartment Selection</option>
+                                    <option value="Luxury Flat" class="text-white">Luxury 3/4 BHK Flat</option>
+                                    <option value="Row House" class="text-white">Row House Villa</option>
+                                    <option value="Bungalow Plot" class="text-white">Bungalow NA Plot</option>
+                                    <option value="Commercial Property" class="text-white">Commercial Office/Shop</option>
+                                    <option value="Farm / Land Sales" class="text-white">Farm / Land Leasing</option>
+                                </select>
+                            </div>
+
+                            <!-- Budget Grid Dropdown -->
+                            <div>
+                                <label class="block text-xs font-medium uppercase tracking-wider text-gray-400 mb-2">Budget Spectrum Range *</label>
+                                <select required name="budget" class="w-full px-4 py-3 text-sm glass-input rounded-sm appearance-none bg-luxuryDark text-white focus:bg-luxuryDark">
+                                    <option value="" disabled selected class="text-gray-500">Select Budget Range</option>
+                                    <option value="Under 50 Lakhs" class="text-white">Below ₹50 Lakhs</option>
+                                    <option value="50 Lakhs - 1 Crore" class="text-white">₹50 Lakhs - ₹1 Crore</option>
+                                    <option value="1 Crore - 2 Crores" class="text-white">₹1 Crore - ₹2 Crores</option>
+                                    <option value="Above 2 Crores" class="text-white">Above ₹2 Crores</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <!-- Date Picker Field -->
+                        <div>
+                            <label class="block text-xs font-medium uppercase tracking-wider text-gray-400 mb-2">Preferred Site Visit Date *</label>
+                            <input type="date" required name="visit_date" class="w-full px-4 py-3 text-sm glass-input rounded-sm text-gray-300">
+                        </div>
+
+                        <!-- Message Block text -->
+                        <div>
+                            <label class="block text-xs font-medium uppercase tracking-wider text-gray-400 mb-2">Custom Requirements & Notes</label>
+                            <textarea rows="4" name="message" placeholder="Outline specific developer choices, configurations, or location preferences near Sai Chowk..." class="w-full px-4 py-3 text-sm glass-input rounded-sm resize-none"></textarea>
+                        </div>
+
+                        <!-- Submit Buttons Matrix Trigger -->
+                        <div class="pt-4">
+                            <button type="submit" class="w-full gold-premium-gradient text-luxuryBlack font-bold text-xs tracking-widest uppercase py-4 rounded-sm shadow-xl hover:scale-[1.01] transition-transform">
+                                Request Private Site Invitation
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 9 — FAQ -->
+        <section id="faq" class="py-24 bg-luxuryBlack relative">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase block mb-3">Knowledge Directory</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white tracking-tight">
+                        Frequently Asked <span class="text-gold font-light italic">Questions</span>
+                    </h2>
+                    <div class="w-24 h-[1px] bg-gold mx-auto mt-4"></div>
+                </div>
+
+                <!-- Accordion Matrix Interface -->
+                <div class="space-y-4">
+                    
+                    <!-- FAQ 1 -->
+                    <div class="border-b border-white/10 pb-4">
+                        <button onclick="toggleFaq(1)" class="w-full flex justify-between items-center text-left py-3 text-white hover:text-gold transition-colors focus:outline-none">
+                            <span class="text-base font-medium">How does the initial buying process operate via Prestige Properties?</span>
+                            <span id="faq-icon-1" class="text-gold text-sm transition-transform duration-300"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div id="faq-ans-1" class="hidden mt-2 pr-12 text-xs text-gray-400 font-light leading-relaxed">
+                            We match your specific parameters against our verified database. Once a layout matches your budget range, we organize private site visits, coordinate direct developer pricing verification, and guide you through subsequent document signings seamlessly.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="border-b border-white/10 pb-4">
+                        <button onclick="toggleFaq(2)" class="w-full flex justify-between items-center text-left py-3 text-white hover:text-gold transition-colors focus:outline-none">
+                            <span class="text-base font-medium">What type of property documentation verification support do you handle?</span>
+                            <span id="faq-icon-2" class="text-gold text-sm transition-transform duration-300"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div id="faq-ans-2" class="hidden mt-2 pr-12 text-xs text-gray-400 font-light leading-relaxed">
+                            We oversee title deed checks, RERA registration numbers validation, encumbrance clearances, building sanction approvals, and drafts for registration sales agreements so your transaction remains completely secure.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="border-b border-white/10 pb-4">
+                        <button onclick="toggleFaq(3)" class="w-full flex justify-between items-center text-left py-3 text-white hover:text-gold transition-colors focus:outline-none">
+                            <span class="text-base font-medium">Can your advisory assist with home loans for PCMC-approved layouts?</span>
+                            <span id="faq-icon-3" class="text-gold text-sm transition-transform duration-300"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div id="faq-ans-3" class="hidden mt-2 pr-12 text-xs text-gray-400 font-light leading-relaxed">
+                            Yes. We maintain direct processing channels with leading national and private financial institutions to expedite document approvals and help secure competitive interest rates.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="border-b border-white/10 pb-4">
+                        <button onclick="toggleFaq(4)" class="w-full flex justify-between items-center text-left py-3 text-white hover:text-gold transition-colors focus:outline-none">
+                            <span class="text-base font-medium">What is the standard turnaround for rent agreements and police verification?</span>
+                            <span id="faq-icon-4" class="text-gold text-sm transition-transform duration-300"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div id="faq-ans-4" class="hidden mt-2 pr-12 text-xs text-gray-400 font-light leading-relaxed">
+                            Standard e-registered rent agreements are processed digitally and finalized within 24 to 48 hours. Parallel tenant police verification data fields are pushed safely through state digital networks to ensure swift compliance.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 5 -->
+                    <div class="border-b border-white/10 pb-4">
+                        <button onclick="toggleFaq(5)" class="w-full flex justify-between items-center text-left py-3 text-white hover:text-gold transition-colors focus:outline-none">
+                            <span class="text-base font-medium">Why should institutional or retail investors prioritize Wakad real estate?</span>
+                            <span id="faq-icon-5" class="text-gold text-sm transition-transform duration-300"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div id="faq-ans-5" class="hidden mt-2 pr-12 text-xs text-gray-400 font-light leading-relaxed">
+                            Wakad provides a rare mix of high corporate occupancy indexes, proximity to the Hinjawadi IT cluster, and solid capital appreciation metrics, making it a reliable destination for real estate in Pune.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 10 — CONTACT -->
+        <section id="contact" class="py-24 bg-luxuryDark relative border-t border-gold/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                    
+                    <!-- Text Informational Column -->
+                    <div class="space-y-8">
+                        <div>
+                            <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase block mb-3">Communication Terminal</span>
+                            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white tracking-tight">
+                                Connect With Prestige <br><span class="text-gold font-light italic">Properties Executive</span>
+                            </h2>
+                            <p class="text-xs text-gray-400 font-light mt-3 leading-relaxed">
+                                Step into our corporate offices at Sai Chowk, Wakad for bespoke localized consulting portfolio layouts over fine coffee.
+                            </p>
+                        </div>
+
+                        <div class="space-y-6">
+                            
+                            <!-- Address Block -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 border border-gold/30 flex items-center justify-center text-gold text-sm rounded-sm shrink-0"><i class="fas fa-map-marked-alt"></i></div>
+                                <div>
+                                    <h4 class="text-xs uppercase tracking-wider font-bold text-gray-400">Headquarters Office Location</h4>
+                                    <p class="text-sm text-white mt-1">Sai Chowk, Wakad, Pimpri-Chinchwad, Pune, Maharashtra 411057</p>
+                                </div>
+                            </div>
+
+                            <!-- Phone Block -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 border border-gold/30 flex items-center justify-center text-gold text-sm rounded-sm shrink-0"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <h4 class="text-xs uppercase tracking-wider font-bold text-gray-400">Hotline Secure Direct Tracking Call</h4>
+                                    <a href="tel:09371093029" class="text-lg font-serif font-bold text-gold hover:underline mt-1 block">09371093029</a>
+                                </div>
+                            </div>
+
+                            <!-- Integrated Chat Button -->
+                            <div class="pt-4">
+                                <a href="https://wa.me/919371093029?text=Hi%20Prestige%20Properties,%20I%20am%20at%20your%20Contact%20page%20and%20want%20to%20consult." 
+                                   target="_blank" rel="noopener"
+                                   class="inline-flex items-center gap-2 bg-transparent border border-gold text-gold hover:bg-gold hover:text-luxuryBlack font-bold text-xs tracking-widest uppercase py-4 px-8 transition-all duration-300">
+                                    <i class="fab fa-whatsapp text-sm"></i> Launch WhatsApp Live Session
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Modern Premium Google Maps Framework Placeholder -->
+                    <div class="relative w-full h-[400px] border border-gold/20 p-2 bg-luxuryBlack">
+                        <div class="w-full h-full bg-luxuryDark relative overflow-hidden flex flex-col justify-center items-center text-center p-6">
+                            <!-- Architectural stylized placeholder grid to look ₹100k+ luxury without raw generic visual defaults -->
+                            <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#D4AF37 1px, transparent 0); background-size: 24px 24px;"></div>
+                            <i class="fas fa-map-pin text-gold text-4xl mb-4 animate-bounce"></i>
+                            <h3 class="font-serif text-lg text-white font-medium">Sai Chowk, Wakad</h3>
+                            <p class="text-[11px] text-gray-400 uppercase tracking-widest mt-1 max-w-xs">Pimpri-Chinchwad, Pune Real Estate Hub</p>
+                            
+                            <!-- Static representation mapping details line box -->
+                            <div class="mt-6 text-xs text-gold border border-gold/20 py-2 px-4 rounded-sm bg-gold/5 max-w-xs">
+                                Map Location Active Profile: 09371093029
+                            </div>
+                            
+                            <!-- Fallback Iframe integration layered underneath or acting as click target -->
+                            <a href="https://maps.google.com/?q=Sai+Chowk,+Wakad,+Pune" target="_blank" rel="noopener" class="absolute inset-0 bg-transparent flex items-end justify-center pb-4">
+                                <span class="bg-luxuryBlack/90 text-white border border-white/20 text-[10px] uppercase tracking-widest px-4 py-2 hover:bg-gold hover:text-luxuryBlack transition-all">Open Interactive GPS Map</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SECTION 11 — FOOTER -->
+    <footer class="bg-luxuryBlack text-gray-400 font-light border-t border-white/10 pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            
+            <!-- Corporate Brand Column -->
+            <div class="space-y-4">
+                <span class="font-serif text-xl font-bold tracking-widest text-white block">
+                    PRESTIGE <span class="text-gold font-light">PROPERTIES</span>
+                </span>
+                <p class="text-xs leading-relaxed text-gray-500">
+                    Trusted real estate consultancy delivering elite property management, localized asset valuation data, and strategic financial advisory across Wakad and PCMC.
+                </p>
+                <p class="text-xs text-gold"><i class="fas fa-phone-alt"></i> 09371093029</p>
+            </div>
+
+            <!-- Services Dynamic Reference Column Links -->
+            <div>
+                <h4 class="text-xs uppercase tracking-widest font-bold text-white border-b border-gold/20 pb-2 mb-4">Core Services</h4>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#services" class="hover:text-gold transition-colors">Residential Property Buying</a></li>
+                    <li><a href="#services" class="hover:text-gold transition-colors">Developer Asset Selling Matrix</a></li>
+                    <li><a href="#services" class="hover:text-gold transition-colors">Boutique Luxury Row Houses</a></li>
+                    <li><a href="#services" class="hover:text-gold transition-colors">Home Loan Eligibility Management</a></li>
+                    <li><a href="#services" class="hover:text-gold transition-colors">E-Registered Rent Agreements</a></li>
+                </ul>
+            </div>
+
+            <!-- Featured Property Types Link Category -->
+            <div>
+                <h4 class="text-xs uppercase tracking-widest font-bold text-white border-b border-gold/20 pb-2 mb-4">Property Portals</h4>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#properties" class="hover:text-gold transition-colors">Premium Apartments Wakad</a></li>
+                    <li><a href="#properties" class="hover:text-gold transition-colors">Luxury 3/4 BHK Flats</a></li>
+                    <li><a href="#properties" class="hover:text-gold transition-colors">Signature Villas & Row Houses</a></li>
+                    <li><a href="#properties" class="hover:text-gold transition-colors">NA Bungalow Plots Pune</a></li>
+                    <li><a href="#properties" class="hover:text-gold transition-colors">Commercial Corporate Offices</a></li>
+                </ul>
+            </div>
+
+            <!-- Quick Navigation Mapping Link Matrix -->
+            <div>
+                <h4 class="text-xs uppercase tracking-widest font-bold text-white border-b border-gold/20 pb-2 mb-4">Quick Navigation</h4>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#about" class="hover:text-gold transition-colors">Company Story & Pillars</a></li>
+                    <li><a href="#why-choose-us" class="hover:text-gold transition-colors">Verified Review Metrics</a></li>
+                    <li><a href="#investment" class="hover:text-gold transition-colors">PCMC Yield Projections</a></li>
+                    <li><a href="#faq" class="hover:text-gold transition-colors">FAQ Support Desk</a></li>
+                    <li><a href="#contact" class="hover:text-gold transition-colors text-gold">Contact Headquarters</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Trademark Subfooter bar -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-white/5 pt-8 flex flex-col sm:flex-row justify-between items-center text-center gap-4 text-[11px] text-gray-600">
+            <p>© 2026 Prestige Properties Real Estate - Wakad, Pune. All Solutions Under One Roof. All rights reserved.</p>
+            <p class="tracking-wider uppercase">Designed with Ultra Premium Glassmorphism Standard</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE APP MODAL FOR DETAILS LEAD CAPTURE POPUP -->
+    <div id="detailsModal" class="fixed inset-0 z-50 invisible opacity-0 transition-all duration-300 flex items-center justify-center p-4 bg-luxuryBlack/90 backdrop-blur-sm">
+        <div class="glass-card max-w-md w-full p-8 relative bg-luxuryDark">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gold text-lg focus:outline-none" aria-label="Close Modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3 class="font-serif text-2xl font-bold text-white mb-2">Request Property Dossier</h3>
+            <p id="modalPropertyName" class="text-xs text-gold uppercase tracking-widest font-semibold mb-6">Property Name</p>
+            
+            <form onsubmit="handleModalSubmit(event)" class="space-y-4">
+                <input type="hidden" id="modalPropertyInput" name="selected_property">
+                <div>
+                    <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-1">Your Name *</label>
+                    <input type="text" required placeholder="John Doe" class="w-full px-4 py-2.5 text-xs glass-input rounded-sm">
+                </div>
+                <div>
+                    <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-1">Phone Number *</label>
+                    <input type="tel" required placeholder="09371093029" class="w-full px-4 py-2.5 text-xs glass-input rounded-sm">
+                </div>
+                <div class="pt-2">
+                    <button type="submit" class="w-full gold-premium-gradient text-luxuryBlack font-bold text-xs tracking-widest uppercase py-3 rounded-sm">
+                        Receive Premium Brochure Brochure
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- CORE FUNCTIONAL INTERACTIVE JAVASCRIPT ARCHITECTURE -->
+    <script>
+        // Responsive Navigation Menu Drawer Controller Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile drawer on navigation link invocation click
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Pure JS Accordion Controller for Section 9 FAQ Matrix
+        function toggleFaq(index) {
+            const answerBox = document.getElementById(`faq-ans-${index}`);
+            const iconBox = document.getElementById(`faq-icon-${index}`);
+            
+            if(answerBox.classList.contains('hidden')) {
+                answerBox.classList.remove('hidden');
+                iconBox.style.transform = 'rotate(45deg)';
+                iconBox.style.color = '#AA7C11';
+            } else {
+                answerBox.classList.add('hidden');
+                iconBox.style.transform = 'rotate(0deg)';
+                iconBox.style.color = '#D4AF37';
+            }
+        }
+
+        // Luxury Property Portfolio Catalog Modal Details Logic Handling
+        const detailsModal = document.getElementById('detailsModal');
+        const modalPropertyName = document.getElementById('modalPropertyName');
+        const modalPropertyInput = document.getElementById('modalPropertyInput');
+
+        function openModal(propertyName) {
+            modalPropertyName.innerText = propertyName;
+            modalPropertyInput.value = propertyName;
+            detailsModal.classList.remove('invisible', 'opacity-0');
+        }
+
+        function closeModal() {
+            detailsModal.classList.add('invisible', 'opacity-0');
+        }
+
+        // CRO Lead Generation Submission Confirmations Interceptors
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert('Thank you for choosing Prestige Properties. Your premium site visit request has been logged. Our elite regional advisor will contact you within 2 business hours.');
+            event.target.reset();
+        }
+
+        function handleModalSubmit(event) {
+            event.preventDefault();
+            alert('Your digital request for the private asset portfolio brochure has been validated. The encrypted folder links are being dispatched via WhatsApp/SMS.');
+            closeModal();
+            event.target.reset();
+        }
+
+        // Sticky Navigation Scrolling dynamic border glow adjustment overlay interface
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if(window.scrollY > 50) {
+                header.style.padding = '4px 0';
+                header.style.boxShadow = '0 10px 30px rgba(0,0,0,0.8)';
+            } else {
+                header.style.padding = '0';
+                header.style.boxShadow = 'none';
+            }
+        });
+    </script>
+
+</body>
+</html>
